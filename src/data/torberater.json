@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-25",
+  "lastUpdated": "2026-11-26",
   "source": "https://www.anstoss24.de/torberater/",
   "tree": {
     "title": "Torgröße",
@@ -310,7 +310,7 @@
       {
         "label": "Minitor",
         "image": "https://cdn02.plentyone.com/cmj9dsr9tp66/frontend/Torberater/Torgroesse/Minitor_1.png",
-        "total": 12,
+        "total": 13,
         "priceMin": 9.9,
         "priceMax": 949,
         "shopUrl": "https://www.anstoss24.de/torberater/?2=153",
