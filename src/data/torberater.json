@@ -1,5 +1,5 @@
 {
-  "lastUpdated": "2026-11-26",
+  "lastUpdated": "2026-12-01",
   "source": "https://www.anstoss24.de/torberater/",
   "tree": {
     "title": "Torgröße",
@@ -20,7 +20,7 @@
               "label": "Alu-rundrohr",
               "image": "https://cdn02.plentyone.com/cmj9dsr9tp66/frontend/Torberater/Hinterbau/Alu-Rundrohr_1.png",
               "total": 4,
-              "priceMin": 2219,
+              "priceMin": 1979,
               "priceMax": 3829,
               "shopUrl": "https://www.anstoss24.de/torberater/?2=152&3=162",
               "next": {
@@ -31,7 +31,7 @@
                     "label": "Mit",
                     "image": "https://cdn02.plentyone.com/cmj9dsr9tp66/frontend/Torberater/Geraeuschdaemmung/mitdaemmung_1.png",
                     "total": 2,
-                    "priceMin": 2559,
+                    "priceMin": 2349,
                     "priceMax": 3829,
                     "shopUrl": "https://www.anstoss24.de/torberater/?2=152&3=162&99=163",
                     "products": [
@@ -40,8 +40,8 @@
                         "name": "Fussballtor - SILENCE Bolzplatztor - 3,00 x 2,00 m - UNKAPUTTBAR",
                         "url": "https://www.anstoss24.de/fussballtor-silence-bolzplatztor-3-00-x-2-00-m-unkaputtbar/a-9754",
                         "image": "https://cdn02.plentyone.com/cmj9dsr9tp66/item/images/9754/middle/Fussballtor-SILENCE-Bolzplatztor-3-00-x-2-00-m-UNKAPUTTBAR-9754-Bolzplatztor-Unkaputtbar-2.png",
-                        "price": 2559,
-                        "uvp": 3079
+                        "price": 2349,
+                        "uvp": 2819
                       },
                       {
                         "id": 13020,
@@ -57,7 +57,7 @@
                     "label": "Ohne",
                     "image": "https://cdn02.plentyone.com/cmj9dsr9tp66/frontend/Torberater/Geraeuschdaemmung/ohnedaemmung_1.png",
                     "total": 2,
-                    "priceMin": 2219,
+                    "priceMin": 1979,
                     "priceMax": 3509,
                     "shopUrl": "https://www.anstoss24.de/torberater/?2=152&3=162&99=164",
                     "products": [
@@ -66,8 +66,8 @@
                         "name": "Fussballtor - Bolzplatztor - 3,00 x 2,00 m - UNKAPUTTBAR",
                         "url": "https://www.anstoss24.de/fussballtore/kleinfeld-bolzplatztore/fussballtor-bolzplatztor-3-00-x-2-00-m-unkaputtbar/a-255",
                         "image": "https://cdn02.plentyone.com/cmj9dsr9tp66/item/images/255/middle/Fussballtor-Bolzplatztor-3-00-x-2-00-m-UNKAPUTTBAR-255-Bolzplatztor-Unkaputtbar-2.png",
-                        "price": 2219,
-                        "uvp": 2669
+                        "price": 1979,
+                        "uvp": 2379
                       },
                       {
                         "id": 13019,
@@ -127,7 +127,7 @@
               "image": "https://cdn02.plentyone.com/cmj9dsr9tp66/frontend/Torberater/Einsatzzweck/In_Bodenhuelsen_stehend_1.png",
               "total": 2,
               "priceMin": 919,
-              "priceMax": 939,
+              "priceMax": 1009,
               "shopUrl": "https://www.anstoss24.de/torberater/?2=149&3=154",
               "next": {
                 "title": "Netzaufhängung",
@@ -137,8 +137,8 @@
                     "label": "Freie netzaufhängung",
                     "image": "https://cdn02.plentyone.com/cmj9dsr9tp66/frontend/Torberater/Netzaufhaengung/Freie_Netzaufhaengung_2.png",
                     "total": 1,
-                    "priceMin": 939,
-                    "priceMax": 939,
+                    "priceMin": 1009,
+                    "priceMax": 1009,
                     "shopUrl": "https://www.anstoss24.de/torberater/?2=149&3=154&99=156",
                     "products": [
                       {
@@ -146,8 +146,8 @@
                         "name": "Fußballtor - Bundesliga - 7,32 x 2,44 m - freie Netzaufhängung",
                         "url": "https://www.anstoss24.de/fussballtor-bundesliga/a-107",
                         "image": "https://cdn02.plentyone.com/cmj9dsr9tp66/item/images/107/middle/Fussballtor-Bundesliga-7-32-x-2-44-m-freie-Netzaufhaengung-107-Fr-Aufha--ngung--1-.jpeg",
-                        "price": 939,
-                        "uvp": 1129
+                        "price": 1009,
+                        "uvp": 1219
                       }
                     ]
                   },
@@ -176,7 +176,7 @@
               "label": "Mobil",
               "image": "https://cdn02.plentyone.com/cmj9dsr9tp66/frontend/Torberater/Einsatzzweck/Mobil_1.png",
               "total": 4,
-              "priceMin": 1549,
+              "priceMin": 1499,
               "priceMax": 2019,
               "shopUrl": "https://www.anstoss24.de/torberater/?2=149&3=155",
               "next": {
@@ -205,7 +205,7 @@
                     "label": "Ohne",
                     "image": "https://cdn02.plentyone.com/cmj9dsr9tp66/frontend/Torberater/Kippsicherung/Ohne_Kippsicherung_2.png",
                     "total": 3,
-                    "priceMin": 1549,
+                    "priceMin": 1499,
                     "priceMax": 1759,
                     "shopUrl": "https://www.anstoss24.de/torberater/?2=149&3=155&99=160",
                     "products": [
@@ -214,8 +214,8 @@
                         "name": "Fußball Großfeldtor 7,32 x 2,44 m - transportabel und vollverschweißt, inkl. Tornetz",
                         "url": "https://www.anstoss24.de/fussballtore/grossfeldtore/fussball-grossfeldtor-7-32-x-2-44-m-transportabel-und-vollverschweisst/a-1523",
                         "image": "https://cdn02.plentyone.com/cmj9dsr9tp66/item/images/1523/middle/Fussball-Grossfeldtor-7-32-x-2-44-m-transportabel-und-vollverschweisst--inkl--Tornetz-1523-Grossfeld-mobil.png",
-                        "price": 1549,
-                        "uvp": 1859
+                        "price": 1499,
+                        "uvp": 1799
                       },
                       {
                         "id": 14627,
