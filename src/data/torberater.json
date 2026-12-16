@@ -10,7 +10,7 @@
         "image": "https://cdn02.plentyone.com/cmj9dsr9tp66/frontend/Torberater/Torgroesse/Bolzplatztor_1.png",
         "total": 6,
         "priceMin": 839,
-        "priceMax": 3829,
+        "priceMax": 3739,
         "shopUrl": "https://www.anstoss24.de/torberater/?2=152",
         "next": {
           "title": "Hinterbau",
@@ -21,7 +21,7 @@
               "image": "https://cdn02.plentyone.com/cmj9dsr9tp66/frontend/Torberater/Hinterbau/Alu-Rundrohr_1.png",
               "total": 4,
               "priceMin": 1979,
-              "priceMax": 3829,
+              "priceMax": 3739,
               "shopUrl": "https://www.anstoss24.de/torberater/?2=152&3=162",
               "next": {
                 "title": "Geräuschdämmung",
@@ -32,7 +32,7 @@
                     "image": "https://cdn02.plentyone.com/cmj9dsr9tp66/frontend/Torberater/Geraeuschdaemmung/mitdaemmung_1.png",
                     "total": 2,
                     "priceMin": 2349,
-                    "priceMax": 3829,
+                    "priceMax": 3739,
                     "shopUrl": "https://www.anstoss24.de/torberater/?2=152&3=162&99=163",
                     "products": [
                       {
@@ -48,8 +48,8 @@
                         "name": "Fussballtor - SILENCE Bolzplatztor - 3,00 x 2,00 m - mit Basketballaufbau - UNKAPUTTBAR",
                         "url": "https://www.anstoss24.de/fussballtore/bolzplatztore/fussballtor-silence-bolzplatztor-3-00-x-2-00-m-mit-basketballaufbau/a-13020",
                         "image": "https://cdn02.plentyone.com/cmj9dsr9tp66/item/images/13020/middle/Fussballtor-SILENCE-Bolzplatztor-3-00-x-2-00-m-mit-Basketballaufbau-UNKAPUTTBAR-13020-Bolzplatztor-mit-BB-4.png",
-                        "price": 3829,
-                        "uvp": 4599
+                        "price": 3739,
+                        "uvp": 4489
                       }
                     ]
                   },
@@ -58,7 +58,7 @@
                     "image": "https://cdn02.plentyone.com/cmj9dsr9tp66/frontend/Torberater/Geraeuschdaemmung/ohnedaemmung_1.png",
                     "total": 2,
                     "priceMin": 1979,
-                    "priceMax": 3509,
+                    "priceMax": 3459,
                     "shopUrl": "https://www.anstoss24.de/torberater/?2=152&3=162&99=164",
                     "products": [
                       {
@@ -74,8 +74,8 @@
                         "name": "Fussballtor - Bolzplatztor - 3,00 x 2,00 m - mit Basketballaufbau - UNKAPUTTBAR",
                         "url": "https://www.anstoss24.de/fussballtore/bolzplatztore/fussballtor-bolzplatztor-3-00-x-2-00-m-mit-basketballaufbau/a-13019",
                         "image": "https://cdn02.plentyone.com/cmj9dsr9tp66/item/images/13019/middle/Fussballtor-Bolzplatztor-3-00-x-2-00-m-mit-Basketballaufbau-UNKAPUTTBAR-13019-Bolzplatztor-mit-BB-4.png",
-                        "price": 3509,
-                        "uvp": 4219
+                        "price": 3459,
+                        "uvp": 4159
                       }
                     ]
                   }
@@ -322,7 +322,7 @@
               "label": "Alu-rundrohr",
               "image": "https://cdn02.plentyone.com/cmj9dsr9tp66/frontend/Torberater/Hinterbau/Minitor_Rundrohr.png",
               "total": 2,
-              "priceMin": 639,
+              "priceMin": 649,
               "priceMax": 729,
               "shopUrl": "https://www.anstoss24.de/torberater/?2=153&3=162",
               "next": {
@@ -351,8 +351,8 @@
                     "label": "Rechteckprofil",
                     "image": "https://cdn02.plentyone.com/cmj9dsr9tp66/frontend/Torberater/Pfostenprofil/Rechteckprofil_1.png",
                     "total": 1,
-                    "priceMin": 639,
-                    "priceMax": 639,
+                    "priceMin": 649,
+                    "priceMax": 649,
                     "shopUrl": "https://www.anstoss24.de/torberater/?2=153&3=162&99=168",
                     "products": [
                       {
@@ -360,8 +360,8 @@
                         "name": "Aluminium Minitor - vollverschweißt mit geschlossenem Hinterbau - unzerstörbar",
                         "url": "https://www.anstoss24.de/fussballtore/minitore/aluminium-minitor-vollverschweisst-mit-geschlossenem-hinterbau-unzerstoerbar/a-18838",
                         "image": "https://cdn02.plentyone.com/cmj9dsr9tp66/item/images/18838/middle/Aluminium-Minitor-vollverschweisst-mit-geschlossenem-Hinterbau-unzerstoerbar-18838-Minitorrechteckiggh.png",
-                        "price": 639,
-                        "uvp": 769
+                        "price": 649,
+                        "uvp": 779
                       }
                     ]
                   }
